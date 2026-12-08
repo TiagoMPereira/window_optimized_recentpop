@@ -1,0 +1,56 @@
+{
+  "description": "RecBole Pop - split interno do RecBole (LS valid_and_test, TO, por usuario)",
+  "model": "Pop",
+  "pop_impl": "recbole_batch1",
+  "dataset": "mobilerec_recbole_split",
+  "seed": 0,
+  "train_batch_size": 1,
+  "train_neg_sample_args": {
+    "distribution": "none",
+    "sample_num": "none",
+    "alpha": "none",
+    "dynamic": false,
+    "candidate_num": 0
+  },
+  "eval_args": {
+    "split": {
+      "LS": "valid_and_test"
+    },
+    "order": "TO",
+    "group_by": "user",
+    "mode": "full"
+  },
+  "benchmark_filename": null,
+  "n_users": 700111,
+  "n_items": 10173,
+  "n_interactions": 19297019,
+  "n_train": 17896797,
+  "n_valid": 700111,
+  "n_test": 700111,
+  "valid_metric": "NDCG@20",
+  "valid": {
+    "hit@1": 0.002241,
+    "hit@5": 0.007973,
+    "hit@10": 0.012545,
+    "hit@15": 0.016242,
+    "hit@20": 0.020275,
+    "ndcg@1": 0.002241,
+    "ndcg@5": 0.00501,
+    "ndcg@10": 0.006468,
+    "ndcg@15": 0.007429,
+    "ndcg@20": 0.008384
+  },
+  "test": {
+    "hit@1": 0.00268,
+    "hit@5": 0.009841,
+    "hit@10": 0.015093,
+    "hit@15": 0.020874,
+    "hit@20": 0.025557,
+    "ndcg@1": 0.00268,
+    "ndcg@5": 0.00615,
+    "ndcg@10": 0.007824,
+    "ndcg@15": 0.009312,
+    "ndcg@20": 0.01042
+  },
+  "elapsed_s": 3293.56613500003
+}

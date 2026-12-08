@@ -1,0 +1,28 @@
+# Venv propria do RecBole (recbole_pop/venv), separada da venv do mobile_rec_pop.
+# Instalacao (Python 3.12):
+#   python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+#   python -m pip install recbole==1.2.1 --no-deps
+#   python -m pip install -r requirements.txt
+#
+# --no-deps no recbole: ele exige ray<=2.6.3, sem wheel para Python 3.12 (ray
+# so e usado no tuning de hiperparametros, que nao usamos).
+# numpy<2: o RecBole 1.2.1 usa np.float_ (removido no NumPy 2).
+# pandas<3: o RecBole usa fillna(inplace=True) encadeado, que nao funciona no pandas 3.
+# pyarrow<21: as versoes mais novas exigem NumPy 2.
+numpy==1.26.4
+pandas==2.2.3
+pyarrow==20.0.0
+polars
+scipy==1.15.3
+scikit-learn==1.6.1
+tqdm
+colorlog==4.7.2
+colorama==0.4.4
+pyyaml
+tensorboard
+thop
+tabulate
+plotly
+texttable
+psutil
+recbole==1.1.1

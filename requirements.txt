@@ -1,0 +1,6 @@
+numpy==2.0.2
+polars==1.43.2
+pyarrow
+optuna
+numba
+pandas

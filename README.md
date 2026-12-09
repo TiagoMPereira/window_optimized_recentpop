@@ -92,3 +92,13 @@ Results go to `data/output/popularity_matrix_mobilerec/<sampler>/<seed>/`:
 To run the 0-365 day grid for several seeds, use
 `python optimize_pop_matrix_seeds.py` (extra arguments are forwarded to
 `optimize_pop_matrix.py`).
+
+## Benchmark
+
+| Configuration                          |   HR@1   |   HR@5   |   HR@10  |   HR@15  |   HR@20  |  NDCG@5  |  NDCG@10 |  NDCG@15 |  NDCG@20 |
+|----------------------------------------|:--------:|:--------:|:--------:|:--------:|:--------:|:--------:|:--------:|:--------:|:--------:|
+| RecBole-Pop (exact count)              | 0.002680 | 0.009841 | 0.015093 | 0.020874 | 0.025557 | 0.006150 | 0.007824 | 0.009312 | 0.010420 |
+| RecentPop0 (leaky protocol)         | 0.002680 | 0.009841 | 0.015093 | 0.020874 | 0.025557 | 0.006150 | 0.007824 | 0.009312 | 0.010420 |
+| RecentPop0                          | 0.001248 | 0.008293 | 0.012971 | 0.016636 | 0.022011 | 0.004827 | 0.006320 | 0.007283 | 0.008563 |
+| RecentPop30 (window of Ji et al.) | 0.002858 | 0.010367 | 0.017084 | 0.022878 | 0.029001 | 0.006605 | 0.008754 | 0.010271 | 0.011718 |
+| RecentPop*                          | 0.004386 | 0.030266 | 0.047522 | 0.064513 | 0.078824 | 0.017242 | 0.022742 | 0.027226 | 0.030612 |

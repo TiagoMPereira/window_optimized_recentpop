@@ -102,3 +102,6 @@ To run the 0-365 day grid for several seeds, use
 | RecentPop0                          | 0.001248 | 0.008293 | 0.012971 | 0.016636 | 0.022011 | 0.004827 | 0.006320 | 0.007283 | 0.008563 |
 | RecentPop30 (window of Ji et al.) | 0.002858 | 0.010367 | 0.017084 | 0.022878 | 0.029001 | 0.006605 | 0.008754 | 0.010271 | 0.011718 |
 | RecentPop*                          | 0.004386 | 0.030266 | 0.047522 | 0.064513 | 0.078824 | 0.017242 | 0.022742 | 0.027226 | 0.030612 |
+
+### RecentPop - NDCG@20 vs Recent Window
+<img width="248" height="187" alt="ndcg-window" src="https://github.com/user-attachments/assets/969be071-49a2-4e1c-b798-08063933dfaf" />
